@@ -49,3 +49,14 @@ def preprocess_data(X, y):
 
     # Tra ve ket qua
     return X_train, X_test, y_train, y_test
+# Doc truc tiep du lieu de kiem tra
+df = pd.read_csv("data/data.csv", sep=";")
+
+print("KICH THUOC DU LIEU:")
+print(df.shape)
+
+print("\nTEN CAC COT:")
+print(df.columns.tolist())
+
+print("\nKIEU DU LIEU CAC COT:")
+print(df.dtypes)
