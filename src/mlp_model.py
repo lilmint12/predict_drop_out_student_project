@@ -2,7 +2,7 @@ from sklearn.neural_network import MLPClassifier
 
 def create_mlp():
     model = MLPClassifier(
-        hidden_layer_sizes=(64, 32),
+        hidden_layer_sizes=(128, 64),
         activation='relu',
         solver='adam',
         max_iter=500,
