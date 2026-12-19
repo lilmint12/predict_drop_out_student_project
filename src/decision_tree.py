@@ -28,7 +28,7 @@ def create_decision_tree(stage, balanced=True):
 
 # Lưới siêu tham số cho GridSearchCV (tên tham số có tiền tố "model__")
 DT_PARAM_GRID = {
-    "model__max_depth": [4, 6, 8, 10, None],
-    "model__min_samples_leaf": [1, 5, 10, 20],
-    "model__criterion": ["gini", "entropy"],
+    "model__max_depth": [4, 6, 8, 10, None],# Độ sâu tối đa của cây (None = không giới hạn)
+    "model__min_samples_leaf": [1, 5, 10, 20],# Số mẫu tối thiểu cần có ở mỗi nút lá
+    "model__criterion": ["gini", "entropy"],# Tiêu chí đo độ hỗn tạp khi chọn điểm chia nhánh
 }
