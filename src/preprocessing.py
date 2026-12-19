@@ -57,9 +57,9 @@ def build_preprocessor(stage):
             # chuan hoa gia tri moi cot thanh z= (x-(x trung bin huan luyen))/do lech chuan tren tap huan luyen
             # do lech chhuan cot do tren tap huan luyen bang căn(({1->n}Z(xi-x ngang))/n)
             ("binary", "passthrough", binary),
-            # du lieu chi co co hoac khong
+            # du lieu chi co co hoac khong giu nguyen
         ],
-        remainder="drop",   # cột của thời điểm sau bị loại bỏ
+        remainder="drop",   #các cột còn lại của thời điểm sau bị loại bỏ
     )
 def describe_data(X, y):
     """Thống kê nhanh để kiểm tra dữ liệu."""
